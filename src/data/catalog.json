@@ -559,6 +559,471 @@
       "organic": false,
       "essentialOil": false,
       "soldOut": false
+    },
+    {
+      "slug": "eau-de-rose-vaporisateur",
+      "name": "Eau de rose en vaporisateur",
+      "ranges": [
+        "rose"
+      ],
+      "type": "visage",
+      "price": 560,
+      "compareAt": null,
+      "image": "n-eau-rose.jpg",
+      "tagline": "Eau florale de rose de Damas, flacon spray",
+      "description": "Une eau de rose de Damas en flacon vaporisateur, pour rafraîchir et tonifier le visage au quotidien.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Rafraîchit et tonifie le visage",
+        "Flacon vaporisateur pratique",
+        "S’utilise matin et soir"
+      ],
+      "usage": "Vaporiser sur le visage propre, à 20 cm, puis laisser sécher ou tapoter.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "savon-de-rose",
+      "name": "Savon de rose",
+      "ranges": [
+        "rose"
+      ],
+      "type": "corps",
+      "price": 705,
+      "compareAt": null,
+      "image": "n-savon-rose.jpg",
+      "tagline": "Pain de savon à la rose, pour tous types de peau",
+      "description": "Un pain de savon parfumé à la rose pour le visage et le corps.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Nettoie en douceur",
+        "Parfum délicat de rose",
+        "Pour tous types de peau"
+      ],
+      "usage": "Faire mousser sur peau humide, masser puis rincer.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "huile-de-rose-flacon",
+      "name": "Huile de rose",
+      "ranges": [
+        "rose"
+      ],
+      "type": "huile",
+      "price": 890,
+      "compareAt": null,
+      "image": "n-huile-rose.jpg",
+      "tagline": "Huile de soin à la rose",
+      "description": "Une huile de soin parfumée à la rose pour le visage, le corps et les cheveux.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Nourrit la peau",
+        "Parfum de rose",
+        "Visage, corps et cheveux"
+      ],
+      "usage": "Chauffer quelques gouttes entre les mains et masser sur la peau propre.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "huile-essentielle-de-rose",
+      "name": "Huile essentielle de rose",
+      "ranges": [
+        "rose"
+      ],
+      "type": "huile",
+      "price": 1600,
+      "compareAt": null,
+      "image": "n-he-rose.jpg",
+      "tagline": "Huile essentielle de rose, petit flacon",
+      "description": "Une huile essentielle de rose à utiliser diluée, en quelques gouttes.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Parfum intense de rose",
+        "Quelques gouttes suffisent",
+        "À diluer dans une huile végétale"
+      ],
+      "usage": "Toujours diluer dans une huile végétale avant application. Ne pas avaler, tenir hors de portée des enfants.",
+      "organic": false,
+      "essentialOil": true,
+      "soldOut": false
+    },
+    {
+      "slug": "huile-essentielle-girofle",
+      "name": "Huile essentielle de clou de girofle",
+      "ranges": [
+        "argan"
+      ],
+      "type": "huile",
+      "price": 1200,
+      "compareAt": null,
+      "image": "n-he-girofle.jpg",
+      "tagline": "Huile essentielle de clou de girofle",
+      "description": "Une huile essentielle de clou de girofle à utiliser diluée, en quelques gouttes.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Parfum chaud et épicé",
+        "Quelques gouttes suffisent",
+        "À diluer dans une huile végétale"
+      ],
+      "usage": "Toujours diluer dans une huile végétale avant application. Ne pas avaler, tenir hors de portée des enfants.",
+      "organic": false,
+      "essentialOil": true,
+      "soldOut": false
+    },
+    {
+      "slug": "musc-blanc",
+      "name": "Musc blanc",
+      "ranges": [
+        "rose"
+      ],
+      "type": "corps",
+      "price": 1200,
+      "compareAt": null,
+      "image": "n-musc-blanc.jpg",
+      "tagline": "Parfum musc blanc",
+      "description": "Le musc blanc, une note douce et propre à poser sur la peau.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Note douce et propre",
+        "Quelques touches suffisent"
+      ],
+      "usage": "Appliquer une petite quantité sur les poignets et le cou.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "savon-argan-pain",
+      "name": "Savon à l’argan",
+      "ranges": [
+        "argan"
+      ],
+      "type": "corps",
+      "price": 450,
+      "compareAt": null,
+      "image": "n-savon-argan.jpg",
+      "tagline": "Pain de savon à l’huile d’argan",
+      "description": "Un pain de savon à l’huile d’argan pour le visage et le corps.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Nettoie en douceur",
+        "Enrichi en huile d’argan"
+      ],
+      "usage": "Faire mousser sur peau humide, masser puis rincer.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "spray-argan",
+      "name": "Spray à l’argan",
+      "ranges": [
+        "argan"
+      ],
+      "type": "cheveux",
+      "price": 800,
+      "compareAt": null,
+      "image": "n-spray-argan.jpg",
+      "tagline": "Spray à l’huile d’argan",
+      "description": "Un spray à l’huile d’argan au format vaporisateur.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Format spray pratique",
+        "Enrichi en huile d’argan"
+      ],
+      "usage": "Vaporiser sur cheveux propres, sans rincer.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "huile-d-oliban",
+      "name": "Huile d’oliban",
+      "ranges": [
+        "argan"
+      ],
+      "type": "huile",
+      "price": 1200,
+      "compareAt": null,
+      "image": "n-huile-oliban.jpg",
+      "tagline": "Huile à l’encens oliban",
+      "description": "Une huile à l’encens oliban, résine traditionnelle du rituel marocain.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Parfum boisé de l’encens",
+        "Quelques gouttes suffisent"
+      ],
+      "usage": "Masser quelques gouttes sur la peau propre.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "huile-d-argan-jute",
+      "name": "Huile d’argan, pochon en jute",
+      "ranges": [
+        "argan"
+      ],
+      "type": "huile",
+      "price": 1200,
+      "compareAt": null,
+      "image": "n-huile-argan-jute.jpg",
+      "tagline": "Huile d’argan présentée dans son pochon en jute",
+      "description": "L’huile d’argan dans un flacon présenté dans un pochon en jute, idéale à offrir.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Visage, corps et cheveux",
+        "Présentation cadeau en jute"
+      ],
+      "usage": "Chauffer quelques gouttes entre les mains et masser sur la peau ou les longueurs.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "savon-beldi-argan",
+      "name": "Savon beldi à l’argan",
+      "ranges": [
+        "argan"
+      ],
+      "type": "corps",
+      "price": 450,
+      "compareAt": null,
+      "image": "n-savon-beldi-argan.jpg",
+      "tagline": "Savon noir beldi à l’argan, pour le hammam",
+      "description": "Le savon noir beldi à l’argan, base du rituel du hammam.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Prépare la peau au gommage",
+        "Rituel traditionnel du hammam"
+      ],
+      "usage": "Appliquer sur peau humide, laisser poser 5 minutes, puis gommer au gant kessa et rincer.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "savon-beldi-rouge",
+      "name": "Savon beldi rouge",
+      "ranges": [
+        "rose"
+      ],
+      "type": "corps",
+      "price": 705,
+      "compareAt": null,
+      "image": "n-savon-beldi-rouge.jpg",
+      "tagline": "Savon beldi rouge du hammam, pot de 250 g",
+      "description": "Le savon beldi rouge du rituel du hammam, en pot de 250 g.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Rituel traditionnel du hammam",
+        "Pot de 250 g"
+      ],
+      "usage": "Appliquer sur peau humide, laisser poser 5 minutes, puis gommer au gant kessa et rincer.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "creme-argan-pot",
+      "name": "Crème à l’argan",
+      "ranges": [
+        "argan"
+      ],
+      "type": "visage",
+      "price": 1060,
+      "compareAt": null,
+      "image": "n-creme-argan.jpg",
+      "tagline": "Crème de soin à l’huile d’argan",
+      "description": "Une crème de soin à l’huile d’argan pour le visage.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Enrichie en huile d’argan",
+        "Texture crème"
+      ],
+      "usage": "Appliquer sur peau propre, matin et soir.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "gommage-argan-pot",
+      "name": "Gommage à l’argan, pot",
+      "ranges": [
+        "argan"
+      ],
+      "type": "corps",
+      "price": 1100,
+      "compareAt": null,
+      "image": "n-gommage-argan.jpg",
+      "tagline": "Gommage corps à l’huile d’argan",
+      "description": "Un gommage à l’huile d’argan pour le corps.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Exfolie la peau",
+        "Enrichi en huile d’argan"
+      ],
+      "usage": "Appliquer sur peau humide en mouvements circulaires puis rincer. 2 fois par semaine.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "creme-encens-orange",
+      "name": "Crème à l’encens",
+      "ranges": [
+        "argan"
+      ],
+      "type": "visage",
+      "price": 1000,
+      "compareAt": null,
+      "image": "n-creme-orange.jpg",
+      "tagline": "Crème à l’encens, pot orange",
+      "description": "Une crème à l’encens, ingrédient traditionnel du soin marocain.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Parfum de l’encens",
+        "Texture crème"
+      ],
+      "usage": "Appliquer sur peau propre, matin et soir.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "creme-encens-blanche",
+      "name": "Crème à l’encens, pot blanc",
+      "ranges": [
+        "argan"
+      ],
+      "type": "visage",
+      "price": 1000,
+      "compareAt": null,
+      "image": "n-creme-blanche.jpg",
+      "tagline": "Crème à l’encens, pot blanc",
+      "description": "Une crème à l’encens dans son pot blanc.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Parfum de l’encens",
+        "Texture crème"
+      ],
+      "usage": "Appliquer sur peau propre, matin et soir.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "creme-de-rose-100g",
+      "name": "Crème de rose 100 g",
+      "ranges": [
+        "rose"
+      ],
+      "type": "visage",
+      "price": 690,
+      "compareAt": null,
+      "image": "n-creme-rose.jpg",
+      "tagline": "Crème à la rose, pot de 100 g",
+      "description": "Une crème à la rose en pot de 100 g.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Parfum de rose",
+        "Pot de 100 g"
+      ],
+      "usage": "Appliquer sur peau propre, matin et soir.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "gommage-a-la-rose",
+      "name": "Gommage à la rose",
+      "ranges": [
+        "rose"
+      ],
+      "type": "corps",
+      "price": 790,
+      "compareAt": null,
+      "image": "n-gommage-rose.jpg",
+      "tagline": "Gommage corps à la rose",
+      "description": "Un gommage parfumé à la rose pour le corps.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Exfolie la peau",
+        "Parfum de rose"
+      ],
+      "usage": "Appliquer sur peau humide en mouvements circulaires puis rincer. 2 fois par semaine.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "baume-a-levres-rose",
+      "name": "Baume à lèvres à la rose",
+      "ranges": [
+        "rose"
+      ],
+      "type": "visage",
+      "price": 350,
+      "compareAt": null,
+      "image": "n-petit-pot-rose.jpg",
+      "tagline": "Baume à lèvres, petit pot",
+      "description": "Un baume à lèvres en petit pot, sans paraben, sans silicone, sans conservateur selon l’étiquette.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Sans paraben ni silicone",
+        "Petit pot nomade"
+      ],
+      "usage": "Appliquer sur les lèvres autant que nécessaire.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "kit-curcuma",
+      "name": "Kit curcuma",
+      "ranges": [
+        "corps"
+      ],
+      "type": "corps",
+      "price": 1400,
+      "compareAt": null,
+      "image": "n-kit-curcuma.jpg",
+      "tagline": "Kit de soins au curcuma",
+      "description": "Un kit de soins au curcuma pour le rituel beauté.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Kit complet au curcuma"
+      ],
+      "usage": "Suivre l’ordre indiqué sur l’emballage du kit.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
+    },
+    {
+      "slug": "kit-nila-bleu",
+      "name": "Kit Nila bleu",
+      "ranges": [
+        "corps"
+      ],
+      "type": "corps",
+      "price": 1400,
+      "compareAt": null,
+      "image": "n-kit-nila.jpg",
+      "tagline": "Kit de soins à la nila bleue",
+      "description": "Un kit de soins à la nila bleue, poudre traditionnelle du Sahara.",
+      "composition": "Liste complète des ingrédients (INCI) imprimée sur l’emballage, envoyée sur simple demande sur WhatsApp.",
+      "benefits": [
+        "Kit complet à la nila"
+      ],
+      "usage": "Suivre l’ordre indiqué sur l’emballage du kit.",
+      "organic": false,
+      "essentialOil": false,
+      "soldOut": false
     }
   ],
   "coffrets": [

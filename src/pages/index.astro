@@ -13,7 +13,7 @@ import { reviews } from '../data/reviews';
 /** Public asset path that also works when the site is served from a sub-path. */
 const asset = (path: string) => `${import.meta.env.BASE_URL.replace(/\/$/, '')}${path}`;
 
-const featuredSlugs = ['huile-d-argan', 'huile-de-rose', 'creme-a-l-argan', 'eau-de-rose', 'masque-argan-et-rose', 'serum-encens-et-argan', 'savon-a-la-rose', 'lait-corporel-argan-250ml'];
+const featuredSlugs = ['huile-d-argan', 'huile-de-rose', 'gommage-a-l-argan', 'savon-a-la-rose', 'duo-peau-de-lune', 'creme-de-rose', 'gel-douche-glow-recharge', 'lait-corporel-argan-250ml'];
 const featured = featuredSlugs.map((s) => products.find((p) => p.slug === s)).filter((p) => p && !p.soldOut);
 const promo = promoProduct();
 const argan = byRange('argan');

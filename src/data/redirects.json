@@ -3,6 +3,13 @@
   "huile-de-rose-chojairate": "huile-de-rose",
   "huile-d-argan-250ml": "huile-d-argan",
   "huile-d-argane-bio-100ml": "huile-d-argan",
-  "creme-argan-chojairate": "creme-a-l-argan",
-  "eau-de-rose-chojairate": "eau-de-rose"
+  "creme-argan-chojairate": "/argan",
+  "eau-de-rose-chojairate": "/rose",
+  "creme-a-l-argan": "/argan",
+  "masque-argan-et-rose": "/argan",
+  "serum-encens-et-argan": "/argan",
+  "eau-de-rose": "/rose",
+  "huile-essentielle-rose": "/rose",
+  "gommage-a-l-argan-creme": "gommage-a-l-argan",
+  "huile-de-rose-30ml": "huile-de-rose"
 }

@@ -56,7 +56,7 @@ export default defineConfig({
   base: base || undefined,
   trailingSlash: 'ignore',
   // Old product addresses (merged formats, supplier names removed) keep working.
-  redirects: Object.fromEntries(Object.entries(moved).map(([from, to]) => [`/produit/${from}`, `${base}/produit/${to}/`])),
+  redirects: Object.fromEntries(Object.entries(moved).map(([from, to]) => [`/produit/${from}`, to.startsWith("/") ? `${base}${to}/` : `${base}/produit/${to}/`])),
   integrations: [sitemap(), prefixLinks],
   build: { format: 'directory' },
 });

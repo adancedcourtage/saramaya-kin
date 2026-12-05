@@ -22,29 +22,7 @@
       "usage": "Appliquer sur peau humide en mouvements circulaires. Laisser agir 2 minutes, rincer à l’eau tiède. 2 à 3 fois par semaine.",
       "organic": false,
       "essentialOil": false,
-      "soldOut": false,
-      "variants": [
-        {
-          "slug": "gommage-a-l-argan",
-          "label": "Visage et corps",
-          "price": 790,
-          "compareAt": null,
-          "image": "gommage-argan.jpg",
-          "tagline": "Exfoliation argan Face & Body, peau neuve et satinée",
-          "composition": "Huile d’Argan vierge (Argania Spinosa), sel de mer naturel, beurre de karité, glycérine végétale, huiles essentielles naturelles.",
-          "organic": false
-        },
-        {
-          "slug": "gommage-a-l-argan-creme",
-          "label": "Texture crémeuse",
-          "price": 1100,
-          "compareAt": null,
-          "image": "choj-gommage-argan.png",
-          "tagline": "Gommage exfoliant à l’huile d’argan, peau renouvelée et satinée",
-          "composition": "Huile d’Argan vierge (Argania Spinosa), exfoliant naturel, beurre de karité, glycérine végétale.",
-          "organic": false
-        }
-      ]
+      "soldOut": false
     },
     {
       "slug": "huile-de-rose",
@@ -68,29 +46,7 @@
       "usage": "Le soir, 2 à 4 gouttes sur visage et cou propres. Masser délicatement en mouvements ascendants.",
       "organic": false,
       "essentialOil": false,
-      "soldOut": false,
-      "variants": [
-        {
-          "slug": "huile-de-rose-30ml",
-          "label": "Sérum 30 ml",
-          "price": 890,
-          "compareAt": null,
-          "image": "huile-de-rose.jpg",
-          "tagline": "Sérum botanique à la rose, éclat, anti-âge, 30 ml",
-          "composition": "Huile de Rose (Rosa Damascena Flower Oil), vitamine E naturelle, huile de jojoba, extrait de rosier sauvage. 30 ml.",
-          "organic": false
-        },
-        {
-          "slug": "huile-de-rose",
-          "label": "Huile précieuse",
-          "price": 890,
-          "compareAt": null,
-          "image": "choj-huile-rose.png",
-          "tagline": "Huile de rose précieuse, anti-âge, éclat et réparation",
-          "composition": "Huile de Rose (Rosa Damascena Flower Oil), vitamine E, huile de jojoba.",
-          "organic": false
-        }
-      ]
+      "soldOut": false
     },
     {
       "slug": "creme-de-rose",
@@ -292,127 +248,6 @@
       "usage": "Utiliser quotidiennement sous l’eau. Faire mousser entre les mains ou avec un gant de toilette. Rincer abondamment. Convient au visage et au corps.",
       "organic": false,
       "essentialOil": false,
-      "soldOut": false
-    },
-    {
-      "slug": "creme-a-l-argan",
-      "name": "Crème à l’Argan",
-      "ranges": [
-        "argan"
-      ],
-      "type": "visage",
-      "price": 1060,
-      "compareAt": null,
-      "image": "choj-creme-argan.png",
-      "tagline": "Crème hydratante à l’huile d’argan, nutrition et éclat",
-      "description": "Crème hydratante enrichie en huile d’argan pure qui nourrit, répare et protège la peau en profondeur. Sa texture fondante s’absorbe rapidement sans film gras et convient à tous les types de peau.",
-      "composition": "Huile d’Argan (Argania Spinosa), eau florale, beurre de karité, aloe vera, vitamine E.",
-      "benefits": [
-        "Hydratation intense et longue durée",
-        "Nourrit les peaux sèches et déshydratées",
-        "Propriétés anti-âge naturelles",
-        "Texture légère, absorption rapide"
-      ],
-      "usage": "Appliquer matin et/ou soir sur peau propre, masser jusqu’à absorption complète.",
-      "organic": false,
-      "essentialOil": false,
-      "soldOut": false
-    },
-    {
-      "slug": "masque-argan-et-rose",
-      "name": "Masque Argan & Rose",
-      "ranges": [
-        "argan",
-        "rose"
-      ],
-      "type": "visage",
-      "price": 1000,
-      "compareAt": null,
-      "image": "choj-masque-argan-rose.png",
-      "tagline": "Masque nourrissant argan & rose, soin hebdomadaire éclat",
-      "description": "Un masque soin concentré alliant la puissance de l’huile d’argan à la douceur de la rose pour révéler une peau éclatante, nourrie et lissée. Idéal en soin hebdomadaire pour toutes peaux.",
-      "composition": "Huile d’Argan, extrait de rose (Rosa Damascena), argile blanche, aloe vera bio, beurre de karité.",
-      "benefits": [
-        "Nutrition profonde et hydratation intense",
-        "Peau lissée et lumineuse après chaque masque",
-        "Double action argan + rose",
-        "Pour tous types de peau"
-      ],
-      "usage": "Appliquer en couche généreuse sur peau propre. Laisser poser 15–20 min. Rincer à l’eau tiède. 1–2 fois par semaine.",
-      "organic": false,
-      "essentialOil": false,
-      "soldOut": false
-    },
-    {
-      "slug": "serum-encens-et-argan",
-      "name": "Sérum Encens & Argan",
-      "ranges": [
-        "argan"
-      ],
-      "type": "visage",
-      "price": 1500,
-      "compareAt": null,
-      "image": "choj-serum-encens.png",
-      "tagline": "Sérum cutané à l’encens et argan, anti-âge et régénérant",
-      "description": "Un sérum concentré alliant l’action régénérante de l’encens aux propriétés anti-âge de l’huile d’argan. Pénètre rapidement pour lisser, réparer et redensifier la peau dès les premières applications.",
-      "composition": "Extrait d’encens (Boswellia Sacra), huile d’argan, acide hyaluronique, vitamine C, aloe vera bio.",
-      "benefits": [
-        "Action anti-âge et régénérante intense",
-        "Lisse et redensifie la peau en profondeur",
-        "Pénétration rapide, confort immédiat",
-        "Éclat retrouvé dès 2 semaines"
-      ],
-      "usage": "Appliquer quelques gouttes sur peau propre, matin et/ou soir, avant la crème. Masser délicatement.",
-      "organic": false,
-      "essentialOil": false,
-      "soldOut": false
-    },
-    {
-      "slug": "eau-de-rose",
-      "name": "Eau de Rose",
-      "ranges": [
-        "rose"
-      ],
-      "type": "visage",
-      "price": 560,
-      "compareAt": null,
-      "image": "choj-eau-rose.png",
-      "tagline": "Eau de rose naturelle, tonique floral apaisant et hydratant",
-      "description": "Eau florale pure distillée à partir des roses de Damas. Tonifie, hydrate et apaise la peau en un geste. Parfaite comme brumisation quotidienne ou comme base de la routine beauté naturelle.",
-      "composition": "Eau distillée de rose (Rosa Damascena). Sans alcool, sans conservateurs.",
-      "benefits": [
-        "Tonifie et resserre les pores",
-        "Apaise les rougeurs et peaux réactives",
-        "Brumisation hydratante à tout moment",
-        "Prépare la peau aux soins suivants"
-      ],
-      "usage": "Vaporiser sur visage et cou matin et soir après nettoyage, ou comme brumisation tout au long de la journée.",
-      "organic": false,
-      "essentialOil": false,
-      "soldOut": false
-    },
-    {
-      "slug": "huile-essentielle-rose",
-      "name": "Huile Essentielle Rose",
-      "ranges": [
-        "rose"
-      ],
-      "type": "huile",
-      "price": 1600,
-      "compareAt": null,
-      "image": "choj-he-rose.png",
-      "tagline": "Huile essentielle de rose, l’élixir floral précieux",
-      "description": "L’une des huiles essentielles les plus précieuses au monde, extraite des pétales de rose de Damas. Parfum floral enivrant, propriétés anti-âge, réconfortantes et apaisantes.",
-      "composition": "Huile essentielle de Rosa Damascena 100% pure et naturelle.",
-      "benefits": [
-        "Parfum floral exceptionnel",
-        "Propriétés anti-âge et régénératrices",
-        "Apaise les peaux sensibles",
-        "Harmonisante sur le plan émotionnel"
-      ],
-      "usage": "Diluer dans huile végétale (1%). En diffusion : 2–3 gouttes. Quelques gouttes dans la crème ou le bain.",
-      "organic": false,
-      "essentialOil": true,
       "soldOut": false
     },
     {
